@@ -32,7 +32,7 @@ WHAT THE MOD DOES
   - The HUD and menus are on a floating screen; point at it with the laser and pull the trigger to click.
   - If the game draws its world in its own low-res viewport, that world is given to the headset.
 
-CONTROLS (UGVR makes your controllers a gamepad; MOLDRISE's own gamepad layout, plus the triggers added by the mod)
+VR CONTROLS
 -
   Right trigger or A = interact / pick up / search / continue dialog - AIM WITH YOUR RIGHT HAND (the laser)
   Left trigger       = flashlight
